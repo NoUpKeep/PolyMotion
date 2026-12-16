@@ -1,5 +1,8 @@
 # PolyMotion User Guide
 
+![Language](https://img.shields.io/badge/language-QB64--PE-blue)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)
+
 16 Dec 2026
 
 ## Welcome
